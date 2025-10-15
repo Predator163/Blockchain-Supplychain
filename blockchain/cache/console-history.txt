@@ -1,0 +1,9 @@
+await ethers.provider.send("eth_getBlockByNumber", ["0x6", true])
+await ethers.provider.getBlock(6)
+await ethers.provider.getBlockNumber()
+await ethers.provider.getBlockWithTransactions(6)
+(await ethers.provider.getBlockNumber())
+const blockWithTx = await ethers.provider.getBlockWithTransactions(6);
+const block = await ethers.provider.getBlock(6);
+console.log(block);
+const block = await ethers.provider.getBlock(6);

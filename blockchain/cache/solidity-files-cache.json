@@ -1,0 +1,238 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "D:\\github\\SIH2025\\sih2025\\supply-chain-eth\\blockchain\\contracts\\Distributor.sol": {
+      "lastModificationDate": 1758618487920,
+      "contentHash": "711b3422305f40eb8eb3d45d462ac4fa",
+      "sourceName": "contracts/Distributor.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "./SupplyChain.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "Distributor"
+      ]
+    },
+    "D:\\github\\SIH2025\\sih2025\\supply-chain-eth\\blockchain\\contracts\\SupplyChain.sol": {
+      "lastModificationDate": 1759056783393,
+      "contentHash": "59c4691d539faa68be8abe5e9ee42b2c",
+      "sourceName": "contracts/SupplyChain.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "./ValidationLibrary.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "SupplyChain"
+      ]
+    },
+    "D:\\github\\SIH2025\\sih2025\\supply-chain-eth\\blockchain\\contracts\\ValidationLibrary.sol": {
+      "lastModificationDate": 1758895273245,
+      "contentHash": "c46a3dc0d90f93d56af9eae3921e6436",
+      "sourceName": "contracts/ValidationLibrary.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "ValidationLibrary"
+      ]
+    },
+    "D:\\github\\SIH2025\\sih2025\\supply-chain-eth\\blockchain\\contracts\\Wholesaler.sol": {
+      "lastModificationDate": 1758914554179,
+      "contentHash": "f0509a304248f47f7539cb3deaeb1c16",
+      "sourceName": "contracts/Wholesaler.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "./SupplyChain.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "Wholesaler"
+      ]
+    },
+    "D:\\github\\SIH2025\\sih2025\\supply-chain-eth\\blockchain\\contracts\\Retailer.sol": {
+      "lastModificationDate": 1758914743127,
+      "contentHash": "dba4edd7ddc8f5ecd2af5c2827592fd5",
+      "sourceName": "contracts/Retailer.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "./SupplyChain.sol",
+        "./ValidationLibrary.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "Retailer"
+      ]
+    },
+    "D:\\github\\SIH2025\\sih2025\\supply-chain-eth\\blockchain\\contracts\\Farmer.sol": {
+      "lastModificationDate": 1758549511036,
+      "contentHash": "81e99445872f0247ab506a66a6275cb3",
+      "sourceName": "contracts/Farmer.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "./SupplyChain.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "Farmer"
+      ]
+    }
+  }
+}
